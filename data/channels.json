@@ -1,0 +1,584 @@
+{
+ "hosts": [
+  "https://cdn06khi.tamashaweb.com:8087",
+  "https://cdn12isb.tamashaweb.com:8087"
+ ],
+ "channels": [
+  {
+   "id": "n-ary-news",
+   "title": "ARY News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/1684242189-logo.webp?id=58",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/ARYnews-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-geo-news",
+   "title": "Geo News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/geo-news-live.webp?id=80",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/geoNews-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-hum-news",
+   "title": "HUM News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/HUM-News-Channel-logo.webp?id=84",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/humnews-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-samaa-tv",
+   "title": "Samaa TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/samaa-tv-live.webp?id=13",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/samaaTV-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-bol-news",
+   "title": "Bol News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/bol-news-live.webp?id=87",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/BolNews-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-express-news",
+   "title": "Express News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/express-news-live.webp?id=84",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/expressnews-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-aaj-news",
+   "title": "Aaj News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/aaj-news-live.webp?id=70",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/AajNews-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-ktn-news",
+   "title": "KTN News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/ktn-news-live.webp?id=41",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/ktnNews-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-sindh-news",
+   "title": "Sindh News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/sindh-tv-news-live.webp?id=30",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/SindhNews-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-a1-tv",
+   "title": "A1 TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/a1-tv-live.webp?id=60",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/A1TV-abr/live/vsat-124L/chunks.m3u8"
+  },
+  {
+   "id": "n-al-jazeera",
+   "title": "Al Jazeera",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/1706163791-logo.webp?id=57",
+   "group": "news",
+   "category": "International",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/AL-Jazeera-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-dawn-news",
+   "title": "Dawn News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/dawn-news-live.webp?id=44",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/DawnNews-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-suno-news",
+   "title": "Suno News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/1709545345-logo.webp?id=42",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/Suno_News-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-neo-news",
+   "title": "Neo News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/neo-tv-live.webp?id=11",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/NeoNews-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-cnn",
+   "title": "CNN",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/cnn-news-live.webp?id=34",
+   "group": "news",
+   "category": "International",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/Livecnn-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-abn-news",
+   "title": "ABN News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/1686912075-logo.webp?id=10",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/ABNnews-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-abb-takk",
+   "title": "Abb Takk",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/abb-takk-news-live.webp?id=78",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/abbtak-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-gnn",
+   "title": "GNN",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/gnn-live.webp?id=68",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/GNN-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-24-news",
+   "title": "24 News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/channel-24-live.webp?id=60",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/24News-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-roz-news",
+   "title": "Roz News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/roze-news-live.webp?id=92",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/RozNews-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-news-one",
+   "title": "News One",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/news-one-live.webp?id=32",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/NewsOne-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-public-tv",
+   "title": "Public TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/public-news-live.webp?id=37",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/PublicTV-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-city-42",
+   "title": "City 42",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/city-42-live.webp?id=97",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/city42(vnw)-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-metro-1-news",
+   "title": "Metro 1 News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/metro-1-news-live.webp?id=98",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/Metro1News-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-time-news",
+   "title": "Time News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/time-news-live.webp?id=19",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/TimeNews-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-khyber-news",
+   "title": "Khyber News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/1685537412-logo.webp?id=51",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/KhyberNews-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-k21",
+   "title": "K21",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/k21-news-live.webp?id=84",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/K21-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-city-41",
+   "title": "City 41",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/city41-live.webp?id=72",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/city41News-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-dw-news",
+   "title": "DW News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/DW-english-live.webp?id=21",
+   "group": "news",
+   "category": "International",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/DWNews-abr/playlist.m3u8"
+  },
+  {
+   "id": "n-pnn",
+   "title": "PNN",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/AIKNEWS-LOGO.webp?id=60",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/PNN-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-green-entertainment",
+   "title": "Green Entertainment",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/1702552123-logo.webp?id=17",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/Green_Entertainment-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-ary-digital",
+   "title": "ARY Digital",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/ary-digital-live-logo.webp?id=51",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/ARYdigital-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-geo-entertainment",
+   "title": "Geo Entertainment",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/geo-entertainment-live.webp?id=98",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/GeoEntertainment-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-hum-tv",
+   "title": "Hum TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/HUM-TV-Channel-logo.webp?id=30",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/humTV-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-ary-zindagi",
+   "title": "ARY Zindagi",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/ary-zindagi-live-logo.webp?id=58",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/ARYzindagi-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-play-tv",
+   "title": "Play TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/play-tv-live.webp?id=18",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/play-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-aaj-entertainment",
+   "title": "Aaj Entertainment",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/aaj-entertainment-live.webp?id=75",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/AajEntertainment-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-see-tv",
+   "title": "See TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/see-tv-live.webp?id=71",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/seeTV-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-bol-entertainment",
+   "title": "Bol Entertainment",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/bol-entertainment-live.webp?id=33",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/BolEntertainment-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-express-entertainment",
+   "title": "Express Entertainment",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/express-entertainment-live.webp?id=64",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/ExpressEntertainment-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-sab-tv",
+   "title": "Sab TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/1686044497-logo.webp?id=59",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/SabTV-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-aan-tv",
+   "title": "AAN TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/1681977574-logo.webp?id=23",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/AAN-TV-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-hum-sitaray",
+   "title": "Hum Sitaray",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/HUM-Sitaray-Channel-logo.webp?id=27",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/HumSitaray-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-tv-one",
+   "title": "TV One",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/tv-one-live.webp?id=92",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/TVOne-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-a-plus",
+   "title": "A Plus",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/a-plus-live.webp?id=86",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/Aplus-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-ktn-entertainment",
+   "title": "KTN Entertainment",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/ktn-entertainment-live.webp?id=40",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/ktnEntertainment-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-kashish-tv",
+   "title": "Kashish TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/kashish-live.webp?id=12",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/KashishTV-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-sindh-tv",
+   "title": "Sindh TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/sindh-tv-live.webp?id=56",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/sindhTV-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-ltn-family",
+   "title": "LTN Family",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/ltn-family-live.webp?id=49",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/LTNFamily-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-apna-tv",
+   "title": "Apna TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/apna-tv-live.webp?id=61",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/Apna-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-mehran-tv",
+   "title": "Mehran TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/mehran-tv-logo.webp?id=100",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/MehranTV-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-hum-masala",
+   "title": "Hum Masala",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/HUM-Masala-Channel-logo.webp?id=13",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/hummasala-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-lahore-rang",
+   "title": "Lahore Rang",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/lahore-rang-logo.webp?id=75",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/LahoreRung-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-avt-khyber",
+   "title": "AVT Khyber",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/1685537734-logo.webp?id=53",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/AVTkhyberTV-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-channel-5",
+   "title": "Channel 5",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/channel-five-live.webp?id=79",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/Channel5-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-rohi-tv",
+   "title": "Rohi TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/rohi-live.webp?id=46",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/RohiTV-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-waseeb",
+   "title": "Waseeb",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/waseb-live.webp?id=100",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/waseeb-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-mashriq-tv",
+   "title": "Mashriq TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/mashriq-tv-live.webp?id=53",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/mashriqtv-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-kohinoor-tv",
+   "title": "Kohinoor TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/kohenoor-tv-live.webp?id=16",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/KohinoorTV-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-kay2-tv",
+   "title": "Kay2 TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/1685535127-logo.webp?id=48",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/Kay2-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-pashto-1",
+   "title": "Pashto 1",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/HUM-Pashto-Channel-logo.webp?id=29",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/Pashto1-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-filmax",
+   "title": "Filmax",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/filmax-live.webp?id=58",
+   "group": "entertainment",
+   "category": "Movies",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/Filmax-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-cartoon-network",
+   "title": "Cartoon Network",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/cartoon-network-live.webp?id=41",
+   "group": "entertainment",
+   "category": "Kids",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/cartoonnetwork-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-minimax",
+   "title": "Minimax",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/1702633459-logo.webp?id=70",
+   "group": "entertainment",
+   "category": "Kids",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/Minimax-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-baby-tv",
+   "title": "Baby TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/baby-tv-live.webp?id=71",
+   "group": "entertainment",
+   "category": "Kids",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/BabyTV-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-8xm",
+   "title": "8XM",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/8xm-live.webp?id=92",
+   "group": "entertainment",
+   "category": "Music",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/8xm-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-jalwa",
+   "title": "Jalwa",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/jalwa-tv-live.webp?id=82",
+   "group": "entertainment",
+   "category": "Music",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/jalwa-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-epl",
+   "title": "EPL",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/TMSH-1724158879315.webp?id=28",
+   "group": "entertainment",
+   "category": "Sports",
+   "url": "https://cdn06khi.tamashaweb.com:8087/YlUHeDQb7a/EPL-A-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-madni-channel",
+   "title": "Madni Channel",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/madani-channel-live.webp?id=59",
+   "group": "entertainment",
+   "category": "Religious",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/Madni-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-saudi-sunnah",
+   "title": "Saudi Sunnah",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/saudi-sunnah-madinah-tv-hd-live.webp?id=38",
+   "group": "entertainment",
+   "category": "Religious",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/SaudiSunnah(NW)-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-saudi-makkah",
+   "title": "Saudi Makkah",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/saudi-quran-makkah-tv-hd-live.webp?id=43",
+   "group": "entertainment",
+   "category": "Religious",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/Saudimakkah(nw)-abr/playlist.m3u8"
+  },
+  {
+   "id": "pk-discover-pakistan",
+   "title": "Discover Pakistan",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/discover-pakistan-live-logo.webp?id=100",
+   "group": "entertainment",
+   "category": "Documentary",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/DiscoveryPakistan-abr/playlist.m3u8"
+  }
+ ]
+}

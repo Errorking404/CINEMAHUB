@@ -1,0 +1,194 @@
+{
+ "note": "Not served. Failed the in-app Channel test; move an entry back into channels.json (and its host into 'hosts') to re-enable.",
+ "channels": [
+  {
+   "id": "n-tamasha-news",
+   "title": "Tamasha News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/1744124970890.webp?id=100",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/jazzauth/Tamasha-News-abr/playlist.m3u8",
+   "reason": "403 - /jazzauth/ path needs Jazz authentication"
+  },
+  {
+   "id": "n-ptv-news",
+   "title": "PTV News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/1750321735602.webp?id=97",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn23lhr.tamashaweb.com:8087/jazzauth/PTVNews-abr/playlist.m3u8",
+   "reason": "403 - /jazzauth/ path needs Jazz authentication"
+  },
+  {
+   "id": "n-365-news",
+   "title": "365 News",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/1745518926422.webp?id=34",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn22lhr.tamashaweb.com:8087/jazzauth/365News-abr/playlist.m3u8",
+   "reason": "403 - /jazzauth/ path needs Jazz authentication"
+  },
+  {
+   "id": "n-such-tv",
+   "title": "Such TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/such-tv-live.webp?id=96",
+   "group": "news",
+   "category": "Pakistan",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/SuchTV/playlist.m3u8",
+   "reason": "404 - removed from the CDN (tested from a Pakistani connection)"
+  },
+  {
+   "id": "pk-urdu-1",
+   "title": "Urdu 1",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/urdu-1-live.webp?id=64",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/urdu-1-abr/playlist.m3u8",
+   "reason": "404 - removed from the CDN (tested from a Pakistani connection)"
+  },
+  {
+   "id": "pk-aur-life",
+   "title": "Aur Life",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/1745518766547.webp?id=81",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/jazzauth/AurLife-abr/playlist.m3u8",
+   "reason": "403 - /jazzauth/ path needs Jazz authentication"
+  },
+  {
+   "id": "pk-set-entertainment",
+   "title": "Set Entertainment",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/1730720761397.webp?id=65",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn23lhr.tamashaweb.com:8087/YlUHeDQb7a/SetEntertainment-abr/live/vsat-setent-L/chunks.m3u8",
+   "reason": "404 - removed from the CDN (tested from a Pakistani connection)"
+  },
+  {
+   "id": "pk-ptv-home",
+   "title": "PTV Home",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/1750321510303.webp?id=52",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn23lhr.tamashaweb.com:8087/jazzauth/PTVHome-abr/playlist.m3u8",
+   "reason": "403 - /jazzauth/ path needs Jazz authentication"
+  },
+  {
+   "id": "pk-ptv-world",
+   "title": "PTV World",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/1750322208140.webp?id=36",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn22lhr.tamashaweb.com:8087/jazzauth/PTVWorld-abr/playlist.m3u8",
+   "reason": "403 - /jazzauth/ path needs Jazz authentication"
+  },
+  {
+   "id": "pk-ptv-national",
+   "title": "PTV National",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/1750322366525.webp?id=55",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn22lhr.tamashaweb.com:8087/jazzauth/PTVNational-abr/playlist.m3u8",
+   "reason": "403 - /jazzauth/ path needs Jazz authentication"
+  },
+  {
+   "id": "pk-afghan-tv",
+   "title": "Afghan TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/afghan-tv-live.webp?id=37",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/AfghanTV-abr/playlist.m3u8",
+   "reason": "404 - removed from the CDN (tested from a Pakistani connection)"
+  },
+  {
+   "id": "pk-champion-tv",
+   "title": "Champion TV",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/champion-tv-live.webp?id=65",
+   "group": "entertainment",
+   "category": "Drama & Entertainment",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/championtv-abr/playlist.m3u8",
+   "reason": "404 - removed from the CDN (tested from a Pakistani connection)"
+  },
+  {
+   "id": "pk-film-world",
+   "title": "Film World",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/filmworld-live.webp?id=27",
+   "group": "entertainment",
+   "category": "Movies",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/filmworld-abr/playlist.m3u8",
+   "reason": "404 - removed from the CDN (tested from a Pakistani connection)"
+  },
+  {
+   "id": "pk-movie-one",
+   "title": "Movie One",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/movie-one-live.webp?id=82",
+   "group": "entertainment",
+   "category": "Movies",
+   "url": "https://cdn21lhr.tamashaweb.com:8087/jazzauth/MovieOne-abr/playlist.m3u8",
+   "reason": "403 - /jazzauth/ path needs Jazz authentication"
+  },
+  {
+   "id": "pk-nick-jr",
+   "title": "Nick Jr",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/1729547438288.webp?id=32",
+   "group": "entertainment",
+   "category": "Kids",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/Nick-Jr-abr/playlist.m3u8",
+   "reason": "404 - removed from the CDN (tested from a Pakistani connection)"
+  },
+  {
+   "id": "pk-nick-india",
+   "title": "Nick India",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/TMSH-1720190626301.webp?id=31",
+   "group": "entertainment",
+   "category": "Kids",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/Nick-India-abr/playlist.m3u8",
+   "reason": "404 - removed from the CDN (tested from a Pakistani connection)"
+  },
+  {
+   "id": "pk-nick-jr-hindi",
+   "title": "Nick Jr Hindi",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/1729547557701.webp?id=77",
+   "group": "entertainment",
+   "category": "Kids",
+   "url": "https://cdn12isb.tamashaweb.com:8087/YlUHeDQb7a/Nick-Jr-Hindi-abr/playlist.m3u8",
+   "reason": "404 - removed from the CDN (tested from a Pakistani connection)"
+  },
+  {
+   "id": "pk-animal-planet",
+   "title": "Animal Planet",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/1200px-2018_Animal_Planet_logo.svg.png",
+   "group": "entertainment",
+   "category": "Kids",
+   "url": "https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/AnimalPlanet-abr/playlist.m3u8",
+   "reason": "404 - removed from the CDN (tested from a Pakistani connection)"
+  },
+  {
+   "id": "pk-ptv-sports-hd",
+   "title": "PTV Sports HD",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/1750321954030.webp?id=31",
+   "group": "entertainment",
+   "category": "Sports",
+   "url": "https://cdn21lhr.tamashaweb.com:8087/jazzauth/PTVSports-abr/playlist.m3u8",
+   "reason": "403 - /jazzauth/ path needs Jazz authentication"
+  },
+  {
+   "id": "pk-ten-sports-hd",
+   "title": "Ten Sports HD",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/logo/ten-sports-hd-logo.webp?id=64",
+   "group": "entertainment",
+   "category": "Sports",
+   "url": "https://cdn07isb.tamashaweb.com:8087/YlUHeDQb7a/157-3H/playlist.m3u8",
+   "reason": "404 - removed from the CDN (tested from a Pakistani connection)"
+  },
+  {
+   "id": "pk-eurosport",
+   "title": "Eurosport",
+   "logo": "https://canvas.tamashaweb.com/jazzlive/uploads/channels/1686912440-logo.webp?id=37",
+   "group": "entertainment",
+   "category": "Sports",
+   "url": "https://cdn22lhr.tamashaweb.com:8087/jazzauth/Eurosport-abr/playlist.m3u8",
+   "reason": "403 - /jazzauth/ path needs Jazz authentication"
+  }
+ ]
+}
